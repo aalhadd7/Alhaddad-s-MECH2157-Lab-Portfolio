@@ -299,9 +299,9 @@ If I were to repeat this project, I would:
 
 This project demonstrates the application of a precision sliding-fit concept in a functional storage box. The two-part design uses internal grooves and a removable lid to provide controlled sliding motion. The design was modified from a front-opening mechanism to a top-opening mechanism to improve accessibility and usability. The total estimated resin consumption was 12.72 mL, meeting the maximum material requirement. Final dimensional measurements and functional testing are required to determine whether the manufactured assembly achieves the intended RC 2 sliding fit.
 
-## References
+### SOLIDWORKS CAD Files
 
-- [Machinery's Handbook, 31st Edition - Running and Sliding Fits](https://online.flippingbook.com/view/954192180/718-719/)
-- [Formlabs Form 4 Design Guide](https://formlabs.com/white-papers/form-4-design-guide/)
-- [Formlabs Clear V5 Resin](https://formlabs.com/products/clear-resin/)
+The following files contain the two components of the sliding-fit storage box.
 
+- [Sliding Lid – LID.SLDPRT](./LID.SLDPRT)
+- [Storage Box – BOX.SLDPRT](./BOX.SLDPRT)
